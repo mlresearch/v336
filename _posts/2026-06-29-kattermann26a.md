@@ -4,14 +4,14 @@ title: Recursively Enumerably Representable Classes and Computable Versions of t
 section: Original Papers
 abstract: We study computable probably approximately correct (CPAC) learning, where
   learners are required to be computable functions. It had been previously observed
-  that the Fundamental Theorem of Sta- tistical Learning, which characterizes PAC
+  that the Fundamental Theorem of Statistical Learning, which characterizes PAC
   learnability by finiteness of the Vapnik-Chervonenkis (VC-)dimension, no longer
-  holds in this framework. Recent works recovered analogs of the Funda- mental Theorem
+  holds in this framework. Recent works recovered analogs of the Fundamental Theorem
   in the computable setting, for instance by introducing an effective VC-dimension.
   In this work, we investigate the relationship between CPAC learning and recursively
   enumerable representable (RER) classes, hypothesis classes whose members can be
   algorithmically listed, in the context of the Fundamental Theorem. We demonstrate
-  that the RER property is deeply con- nected to CPAC learning by characterizing several
+  that the RER property is deeply connected to CPAC learning by characterizing several
   notions of CPAC learnability via the existence of certain RER classes realizing
   the same samples. We further establish that the RER property alone is sufficient
   to guarantee nonuniform CPAC learnability and give a sufficient condition for CPAC
